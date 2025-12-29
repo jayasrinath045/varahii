@@ -10,7 +10,7 @@ app.use(cors());
 app.use(express.json({ limit: '50mb' }));
 
 // Initialize Google AI
-const genAI = new GoogleGenerativeAI('AIzaSyA0SHTLghq6u4m_uvy7YIg7ivuc94WQgVo');
+const genAI = new GoogleGenerativeAI('AIzaSyDwNa6N7SEEnGYxaq8mB-mWX__1jr9CvVo');
 
 // Test endpoint
 app.get('/api/test', (req, res) => {

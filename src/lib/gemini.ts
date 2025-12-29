@@ -1,6 +1,6 @@
 // Direct Google Gemini API integration for real AI analysis
 export const analyzeWithGemini = async (text: string, type: 'document' | 'threat' | 'chat') => {
-  const API_KEY = 'AIzaSyC17qpr94HcFIgM_LsFV0i17cxQMYghXyw';
+  const API_KEY = 'AIzaSyDwNa6N7SEEnGYxaq8mB-mWX__1jr9CvVo';
   console.log('Using API key:', API_KEY.substring(0, 10) + '...');
   
   try {

@@ -17,7 +17,7 @@ app.use(express.urlencoded({ limit: '50mb', extended: true }));
 const upload = multer({ storage: multer.memoryStorage() });
 
 // Initialize Google AI with correct API version
-const genAI = new GoogleGenerativeAI('AIzaSyA0SHTLghq6u4m_uvy7YIg7ivuc94WQgVo');
+const genAI = new GoogleGenerativeAI('AIzaSyDwNa6N7SEEnGYxaq8mB-mWX__1jr9CvVo');
 
 // Test endpoint
 app.get('/api/test', (req, res) => {
